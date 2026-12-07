@@ -1,7 +1,6 @@
 ## A. Analisis Masalah
-Mahasiswa, terutama mahasiswa baru atau perantau, sering mengalami kesulitan saat memilih tempat kos di sekitar kampus. Pilihan kos cukup banyak, tetapi masing-masing memiliki kelebihan dan kekurangan yang berbeda, seperti harga murah tetapi jaraknya jauh, lokasi dekat tetapi fasilitasnya minim, atau fasilitas lengkap tetapi harganya mahal.
-
-Selama ini perbandingan kos masih dilakukan secara manual dengan mencatat di kertas, catatan ponsel, atau sekadar mengingatnya. Cara tersebut membuat penilaian menjadi kurang objektif, memakan waktu, dan rawan salah pilih. Oleh karena itu, dibutuhkan program sederhana yang dapat menyimpan data kos, menghitung skor rekomendasi secara otomatis berdasarkan harga, jarak, dan fasilitas, serta mempermudah pencarian dan pengurutan pilihan kos terbaik.
+Saat mencari kos, mahasiswa biasanya mengumpulkan informasi dari berbagai sumber yaitu (brosur, survei langsung, atau grup obrolan) 
+lalu mencatatnya di catatan ponsel atau hanya mengandalkan ingatan. Kesulitan ini muncul ketika harus membandingkan banyak pilihan sekaligus berdasarkan beberapa kriteria yang saling bikin perbandingan: harga sewa bulanan, jarak ke kampus, dan kelengkapan fasilitas. Tanpa perhitungan yang konsisten, keputusan sering kali terasa subjektif dan memakan waktu lama.
 
 ## B. Bukti Empathize
 Pengguna sistem ini adalah seorang mahasiswa atau seseorang yang sedang mencari kos dekat temat dia bekerja,bersekolah atau kuliah. Sistem ini hadir untuk membantu menyelesaikan permasalahan tersebut, jadi untuk mencoba sistem ini saya menanyakan ke teman teman terdekat saya dia kos dimana dan apa fasilitas yang didapat serta berapa harganya kos tersebut, dan nanti hasilnya akan muncul manakah kost yang terbaik dari segi harga,kualitas, dan fasilitas.
