@@ -1,8 +1,9 @@
 # Sistem Rekomendasi Tempat Kos Berbasis Terminal (C)
 
-> Identitas Mahasiswa :
+> Identitas :
 > - Nama Lengkap: Mochammad Rasya Keyzano
 > - Kelas: MKB 1B
+> - Mata Kuliah : Algoritma dan Pemrograman C
 
 ---
 
@@ -130,7 +131,7 @@ Program langsung menampilkan 5 data kos contoh beserta skor rekomendasi, rata-ra
 ## 4. Dokumentasi Proyek
 
 - [Usulan Masalah](docs/usulan-masalah.md)
-- [Rancangan Program](docs/rancangan.pdf)
+- [Rancangan Program](docs/rancangan.md)
 - [Laporan Akhir](docs/laporan.md)
 - [Pengujian Program](docs/pengujian.md)
 - [Catatan Proses](docs/catatan-proses.md)
