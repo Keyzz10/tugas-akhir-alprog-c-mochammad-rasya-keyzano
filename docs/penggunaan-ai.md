@@ -1,8 +1,8 @@
-Saya menggunakan AI dalam tugas ini. Bantuan yang saya peroleh adalah belajar mengenai beberapa kode yang saya masih bingung atau belum paham dalam menyusunnya dan AI membantu saya dalam pengetikan md karena saya jujur masih kaku untuk menjelaskan sistem ini, Serta saya bantu menganalisis kesalahan kode saya dimana untuk mempermudah saya dalam proses debugging
+Saya menggunakan AI dalam tugas ini. Bantuan yang saya peroleh adalah belajar mengenai beberapa kode yang saya masih bingung atau belum paham dalam menyusunnya dan AI membantu saya dalam pengetikan md karena saya jujur masih kaku untuk menjelaskan sistem ini serta saya juga belajar cara membuat md yang rapih dengan AI, Serta saya bantu menganalisis kesalahan kode saya dimana untuk mempermudah saya dalam proses debugging
 
-bagian yang terpengaruh adalah bagian perancangannya, saya dibantu AI untuk membuat sistem ini karena saya masih bingung dengan rancangan atau alur sebuah sistem bahasa c ini, jadi saya membahas atau mempelajarinya bersama AI Gemini untuk mengefisiensikan waktu pembuatan.
+bagian yang terpengaruh adalah bagian dokumen md dan beberapa kode sistem, saya dibantu AI untuk membuat sistem ini karena saya masih bingung dengan rancangan atau alur sebuah sistem bahasa c ini, jadi saya membahas atau mempelajarinya bersama AI Gemini untuk mengefisiensikan waktu pembuatan.
 
-kontribusi saya adalah mengetik kode sistem secara maksimal walau masih ada error pada proses debugging jadi saya dibantu AI untuk memahami cara mengfix sebuah error tersebut.
+kontribusi saya adalah mengetik dokumen md sistem dan kode sistem secara maksimal walau masih ada error pada proses debugging jadi saya dibantu AI untuk memahami cara mengfix sebuah error tersebut.
 
 dan cara saya memeriksa hasilnya adalah dengan mengasih skripnya ke ai dan cek tanpa dia fix atau betulkan jika ada error, jadi biar AI tidak membantu saya dalam implementasi kodenya jadi hanya perlu dikasih tau bagian error dan apa masalah yang didapat pada kode tersebut.
 
@@ -162,3 +162,5 @@ Skor Rekomendasi Laptop: 50.00 / 100
 **Poin Penting di Bahasa C**
 - **Type Casting `(float)`:** Wajib dipakai pada variabel `int` (seperti `(float)harga` dan `(float)jamBaterai`) sebelum dibagi. Tanpa ini, pembagian antar `int` di C akan dibulatkan ke bawah menjadi 0.
 - **Penjaga Batas (`if < 0` dan `if > bobot`):** Penting agar data ekstrem (misalnya barang terlalu mahal atau baterai melebihi 15 jam) tidak merusak skala total skor 0–100.
+
+### Terima kasih Gemini
