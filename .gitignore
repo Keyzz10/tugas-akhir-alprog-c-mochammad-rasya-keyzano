@@ -1,0 +1,13 @@
+# Executable dan file build
+*.exe
+*.out
+*.o
+*.obj
+build/
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+
