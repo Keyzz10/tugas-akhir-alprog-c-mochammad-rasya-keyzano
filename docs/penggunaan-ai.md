@@ -1,4 +1,4 @@
-Saya menggunakan AI dalam tugas ini. Bantuan yang saya peroleh adalah belajar mengenai beberapa kode yang saya masih bingung atau belum paham dalam menyusunnya dan belajar cara mengetik md, Serta saya bantu menganalisis kesalahan kode saya dimana untuk mempermudah saya dalam proses debugging
+Saya menggunakan AI dalam tugas ini. Bantuan yang saya peroleh adalah belajar mengenai beberapa kode yang saya masih bingung atau belum paham dalam menyusunnya dan AI membantu saya dalam pengetikan md karena saya jujur masih agak sedikit kaku untuk menjelaskan sistem ini, Serta saya bantu menganalisis kesalahan kode saya dimana untuk mempermudah saya dalam proses debugging
 
 bagian yang terpengaruh adalah bagian perancangannya, saya dibantu AI untuk membuat sistem ini karena saya masih bingung dengan rancangan atau alur sebuah sistem bahasa c ini, jadi saya membahas atau mempelajarinya bersama AI Gemini untuk mengefisiensikan waktu pembuatan.
 
