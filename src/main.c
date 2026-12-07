@@ -5,10 +5,10 @@
 
 typedef struct {
   char nama[50];
-  int harga;     // harga per bulan (Rp)
-  float jarak;   // jarak ke kampus (km)
-  int fasilitas; // skor fasilitas (1 - 10)
-  float skor;    // skor rekomendasi (0 - 100)
+  int harga;
+  float jarak;
+  int fasilitas;
+  float skor;
 } Kos;
 
 void bersihkanBuffer();
@@ -25,7 +25,6 @@ void bersihkanBuffer() {
     ;
 }
 
-// Hitung skor rekomendasi: 40% harga, 30% jarak, 30% fasilitas
 float hitungSkor(int harga, float jarak, int fasilitas) {
   float pHarga = (1.0f - (float)harga / 2000000.0f) * 40.0f;
   if (pHarga < 0)
@@ -128,7 +127,6 @@ void tambahKos(Kos data[], int *n) {
          baru.skor);
 }
 
-// Bubble Sort: urutkan berdasarkan skor tertinggi (descending)
 void urutkanKos(Kos data[], int n) {
   if (n == 0) {
     printf("\nData kosong, tidak bisa diurutkan.\n");
@@ -149,7 +147,6 @@ void urutkanKos(Kos data[], int n) {
   tampilkanKos(data, n);
 }
 
-// Linear Search: cari berdasarkan kata kunci nama
 void cariKos(Kos data[], int n) {
   if (n == 0) {
     printf("\nData kosong, tidak bisa mencari.\n");
