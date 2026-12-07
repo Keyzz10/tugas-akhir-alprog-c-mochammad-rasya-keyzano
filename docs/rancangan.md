@@ -1,15 +1,29 @@
-Rancangan dan Progres
+# Rancangan dan Progres
 
-Flowchart :
+## Flowchart :
 
 ![Flowchart](image/Flowchart%20Tugas%20Akhir%20Alpro.drawio.png)
 
 Gambar Flowchart Lebih Jelas di : https://drive.google.com/file/d/1AEaFZNyAxe2YtfWM6ahLRhW82oP79MnF/view?usp=drive_link
-Penggunaan struct di dalam sistem ini berfungsi untuk mengelompokkan berbagai atribut kos (nama, harga, jarak, fasilitas, dan skor) ke dalam satu kesatuan tipe data. Hal ini mempermudah pengelolaan data sekaligus membuat struktur kode lebih rapi.
 
-Sistem yang saya buat memiliki 7 fungsi (Kecuali Main) yaitu terdiri dari: 1. Menampilkan tabel daftar kos, rata-rata harga, dan rekomendasi terbaik, 2. Menambah data kos baru dari input pengguna, 3.Mengurutkan kos dari skor tertinggi (menggunakan Bubble Sort), 4. Mencari kos berdasarkan kata kunci nama (menggunakan Linear Search), 5. Mengisi 5 data kos awal saat program dijalankan, 6. Menghitung skor rekomendasi (0–100) dari harga, jarak, dan fasilitas, 7. Membersihkan sisa input (tombol Enter/karakter salah) di memori.
+---
 
-Kode NON FINAL : 
+Penggunaan `struct` di dalam sistem ini berfungsi untuk mengelompokkan berbagai atribut kos (nama, harga, jarak, fasilitas, dan skor) ke dalam satu kesatuan tipe data. Hal ini mempermudah pengelolaan data sekaligus membuat struktur kode lebih rapi.
+
+Sistem yang saya buat memiliki 7 fungsi (Kecuali Main) yaitu terdiri dari:
+1. Menampilkan tabel daftar kos, rata-rata harga, dan rekomendasi terbaik,
+2. Menambah data kos baru dari input pengguna,
+3. Mengurutkan kos dari skor tertinggi (menggunakan Bubble Sort),
+4. Mencari kos berdasarkan kata kunci nama (menggunakan Linear Search),
+5. Mengisi 5 data kos awal saat program dijalankan,
+6. Menghitung skor rekomendasi (0–100) dari harga, jarak, dan fasilitas,
+7. Membersihkan sisa input (tombol Enter/karakter salah) di memori.
+
+---
+
+## Kode NON FINAL :
+
+```c
 #include <stdio.h>
 #include <string.h>
 
@@ -121,10 +135,13 @@ int main() {
 
   return 0;
 }
+```
 
-Kendala dan Upaya Perbaikan:
-Validasi input angka masih rentan error (crash / data tidak valid). Pada kode non-final di atas, fungsi scanf() belum dilengkapi pengecekan kesalahan input. Jika pengguna tidak sengaja memasukkan huruf (misalnya "abc") saat diminta memilih menu. Selain itu, pengguna masih bisa memasukkan angka yang tidak masuk akal seperti harga negatif atau skor fasilitas di luar rentang 1–10.
+---
 
-1. Menambahkan validasi do-while dengan pengecekan nilai scanf(): Memeriksa apakah scanf(...) != 1 (gagal membaca angka) atau nilainya di luar batas (misalnya harga <= 0 atau fasilitas < 1 || fasilitas > 10).
-2. Memanggil bersihkanBuffer() saat input salah: Jika pengguna salah ketik huruf, sisa karakter di buffer langsung dibuang sehingga program tidak macet dan dapat meminta input ulang dengan aman.
+## Kendala dan Upaya Perbaikan:
 
+Validasi input angka masih rentan error (crash / data tidak valid). Pada kode non-final di atas, fungsi `scanf()` belum dilengkapi pengecekan kesalahan input. Jika pengguna tidak sengaja memasukkan huruf (misalnya "abc") saat diminta memilih menu. Selain itu, pengguna masih bisa memasukkan angka yang tidak masuk akal seperti harga negatif atau skor fasilitas di luar rentang 1–10.
+
+1. **Menambahkan validasi `do-while` dengan pengecekan nilai `scanf()`:** Memeriksa apakah `scanf(...) != 1` (gagal membaca angka) atau nilainya di luar batas (misalnya `harga <= 0` atau `fasilitas < 1 || fasilitas > 10`).
+2. **Memanggil `bersihkanBuffer()` saat input salah:** Jika pengguna salah ketik huruf, sisa karakter di buffer langsung dibuang sehingga program tidak macet dan dapat meminta input ulang dengan aman.
