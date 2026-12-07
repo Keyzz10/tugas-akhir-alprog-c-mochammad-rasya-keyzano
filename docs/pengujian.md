@@ -1,4 +1,4 @@
-# Laporan Pengujian Program (Test Cases)
+# Laporan Pengujian Program 
 
 Pengujian dilakukan terhadap seluruh fitur utama dan mekanisme validasi input pada [`src/main.c`](../src/main.c) menggunakan 5 data contoh bawaan maupun penambahan data baru di terminal.
 

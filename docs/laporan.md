@@ -87,6 +87,8 @@ Bubble Sort dipilih karena:
 ## J. Pengujian
 Pengujian dilakukan di terminal dengan menggunakan 5 data contoh awal serta penambahan data baru. Pengujian mencakup beberapa kasus, yaitu menjalankan alur menu normal, menampilkan daftar kos dan rekap, menambah data kos baru, menguji validasi saat pengguna salah memasukkan huruf atau angka di luar batas, mengurutkan data berdasarkan skor tertinggi, mencari nama kos yang ditemukan maupun tidak ditemukan, hingga keluar dari program. Seluruh hasil pengujian berjalan sesuai harapan.
 
+Untuk hasil pengujian lebih detail dapat dilihat pada [pengujian.md](pengujian.md).
+
 ## K. Kesimpulan
 Program Sistem Rekomendasi Kos berhasil menyediakan solusi sederhana berbasis terminal untuk membantu mahasiswa membandingkan dan menentukan pilihan kos secara lebih objektif. Program mampu menyimpan data kos, menghitung skor rekomendasi otomatis, menampilkan rekap rata-rata harga serta kos terbaik, mengurutkan data berdasarkan skor tertinggi, dan mencari kos berdasarkan nama.
 
