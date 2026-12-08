@@ -141,7 +141,7 @@ Program langsung menampilkan 5 data kos contoh beserta skor rekomendasi, rata-ra
 
 ## 5. Video Presentasi
 
-- **Link Video Presentasi Youtube **: `[https://youtu.be/gaDIXJZeQco?si=CVRT7vmagRdwJH2L]`
+- **Link Video Presentasi YouTube**: https://youtu.be/gaDIXJZeQco?si=CVRT7vmagRdwJH2L
 
 ---
 
