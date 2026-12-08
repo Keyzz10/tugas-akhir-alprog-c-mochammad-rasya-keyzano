@@ -141,7 +141,7 @@ Program langsung menampilkan 5 data kos contoh beserta skor rekomendasi, rata-ra
 
 ## 5. Video Presentasi
 
-- **Tautan Video (maks. 3 menit)**: `[Isi Link Video YouTube (Unlisted) / Google Drive yang dapat diakses publik]`
+- **Link Video Presentasi Youtube **: `[https://youtu.be/gaDIXJZeQco?si=CVRT7vmagRdwJH2L]`
 
 ---
 
